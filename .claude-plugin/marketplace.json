@@ -1,0 +1,17 @@
+{
+  "name": "HandyCoders",
+  "description": "Claude Code skills maintained by HandyCoders",
+  "owner": {
+    "name": "HandyCoders",
+    "url": "https://github.com/HandyCodersCom"
+  },
+  "plugins": [
+    {
+      "name": "laravel-go",
+      "source": "./plugins/laravel-go",
+      "description": "Build, debug and review Laravel Go (go.laravel.com) applications: condensed, mapped reference for the whole framework plus pointers to the version-matched docs bundled with each app",
+      "category": "frameworks",
+      "tags": ["laravel", "go", "golang", "inertia"]
+    }
+  ]
+}

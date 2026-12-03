@@ -1,0 +1,13 @@
+{
+  "name": "laravel-go",
+  "displayName": "Laravel Go",
+  "version": "0.1.0",
+  "description": "Skill for working with Laravel Go, the official full-stack Go framework from Laravel (module go.laravel.com)",
+  "author": {
+    "name": "HandyCoders",
+    "url": "https://github.com/HandyCodersCom"
+  },
+  "homepage": "https://github.com/HandyCodersCom/claude-skills",
+  "repository": "https://github.com/HandyCodersCom/claude-skills",
+  "keywords": ["laravel", "go", "golang", "inertia", "framework"]
+}
