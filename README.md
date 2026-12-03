@@ -1,16 +1,16 @@
 # HandyCoders Claude Skills
 
 A [Claude Code](https://code.claude.com) plugin marketplace with skills maintained by
-[HandyCoders](https://github.com/HandyCodersCom).
+[HandyCoders](https://github.com/TooHandyCoders).
 
 ## Install
 
 ```bash
-claude plugin marketplace add HandyCodersCom/claude-skills
+claude plugin marketplace add TooHandyCoders/claude-skills
 claude plugin install laravel-go@HandyCoders
 ```
 
-Inside a Claude Code session the same commands are `/plugin marketplace add HandyCodersCom/claude-skills`
+Inside a Claude Code session the same commands are `/plugin marketplace add TooHandyCoders/claude-skills`
 and `/plugin install laravel-go@HandyCoders`. The marketplace name is case-sensitive.
 
 ## Plugins
@@ -57,7 +57,7 @@ A skill is just a folder. Copy or symlink it into your personal or project skill
 directory:
 
 ```bash
-git clone https://github.com/HandyCodersCom/claude-skills.git
+git clone https://github.com/TooHandyCoders/claude-skills.git
 ln -s "$PWD/claude-skills/plugins/laravel-go/skills/laravel-go" ~/.claude/skills/laravel-go
 ```
 
